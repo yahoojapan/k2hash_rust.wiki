@@ -1,4 +1,4 @@
-# K2HASH Rust [![To English](https://github.com/yahoojapan/k2hash_nodejs/wiki/images/jp.png)](Home)
+# K2HASH Rust [![To English](images/jp.png)](Home)
 
 **K2HASH Rust** は [LINEヤフー株式会社](https://www.lycorp.co.jp/en/company/overview/)がオープンソースとして開発している**K2HASH**(NoSQL Key Value Store(KVS) library) の Rustクライアントです。**K2HASH Rust**の詳細は、[こちら](https://docs.rs/k2hash_rust/latest/k2hash_rust/)をご覧ください。 
 
